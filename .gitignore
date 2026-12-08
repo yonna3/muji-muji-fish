@@ -1,0 +1,21 @@
+# OS-generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor settings
+.vscode/
+
+# Temporary and backup files
+*.tmp
+*.bak
+*~
+
+# Logs
+*.log
+
+# Restricted third-party assets
+Objects.png
+Sand_ground.png
+Rocks by Klyssilla_Tileset_32x32.png
+seashellV0.png
