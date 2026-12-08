@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Muji Muji Fish 
 
 A 2D underwater adventure game developed using **Lua** and **LÖVE2D** as a collaborative project assignment in CMPM 80K. Developed by a team of three students. 
@@ -100,3 +101,7 @@ https://northshore.itch.io/free-16x16-pixel-seashells
 ### Additional Acknowledgements
 * NPC module - Original author/source to be confirmed
 * Developed collaboratively by a team of three students for CMPM 80K. 
+=======
+# muji-muji-fish
+A 2D underwater adventure game developed with Lua and LOVE2D. 
+>>>>>>> origin/main
