@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Muji Muji Fish 
 
 A 2D underwater adventure game developed using **Lua** and **LÖVE2D** as a collaborative project assignment in CMPM 80K. Developed by a team of three students. 
